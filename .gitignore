@@ -2,3 +2,6 @@
 .DS_Store
 .env
 .env.*
+
+# Datos locales (exportaciones de SuperCMMS, etc.): no se versionan
+data/
